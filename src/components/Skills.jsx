@@ -1,0 +1,3 @@
+import { skills } from "../data/data";
+function Skills() { return <section id="skills" className="mx-auto max-w-6xl px-6 py-16 md:px-10"><p className="font-semibold uppercase tracking-[0.2em] text-[#0F6B62]">Expertise</p><h2 className="mt-2 text-3xl font-bold">Technical skills</h2><div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{skills.map(({ title, items }) => <article className="card p-5" key={title}><h3 className="font-bold">{title}</h3><div className="mt-4 flex flex-wrap gap-2">{items.map(item => <span className="rounded-full bg-[#e6f3f0] px-3 py-1 text-sm text-[#0F6B62]" key={item}>{item}</span>)}</div></article>)}</div></section> }
+export default Skills;

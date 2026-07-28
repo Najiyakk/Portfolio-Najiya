@@ -1,0 +1,2 @@
+function Navbar() { return <header className="sticky top-0 z-10 border-b border-[#d9e1df] bg-[#f2f5f3]/90 backdrop-blur"><nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4 md:px-10"><a href="#home" className="text-xl font-bold">Najiya K K</a><div className="hidden gap-6 text-sm font-medium md:flex"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav></header> }
+export default Navbar;

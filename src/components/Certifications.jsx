@@ -1,0 +1,3 @@
+import { certifications } from "../data/data";
+function Certifications() { return <section id="certifications" className="bg-[#e6f3f0] px-6 py-16 md:px-10"><div className="mx-auto max-w-6xl"><p className="font-semibold uppercase tracking-[0.2em] text-[#0F6B62]">Learning</p><h2 className="mt-2 text-3xl font-bold">Certifications</h2><div className="mt-7 grid gap-4 sm:grid-cols-3">{certifications.map(cert => <article className="rounded-xl bg-white p-5 shadow-sm" key={cert.name}><h3 className="font-bold">{cert.name}</h3><p className="mt-2 text-slate-600">{cert.issuer}</p></article>)}</div></div></section> }
+export default Certifications;
